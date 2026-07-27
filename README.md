@@ -16,6 +16,7 @@
   <br>
 
   <h2>Certifications</h2>
+  <p>OPIc(오픽) IH(Intermediate High)</p>
   <p>데이터분석 준전문가 (ADsP)</p>
   <p>SQL Developer (SQLD)</p>
   <br>
